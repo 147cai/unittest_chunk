@@ -1,0 +1,20 @@
+# Python bytecode cache
+__pycache__/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# LLM input/output generated data
+chunk_out/
+llm_io/
+llm_outputs/
+
+# IDE and tool config
+.vscode/
+.claude/
+
+# Generated markdown reports (keep README.md)
+PYTHON36_FIXES_CN.md
+VERIFY_PREMISE_CN.md
+chunk_optimization_report.md
